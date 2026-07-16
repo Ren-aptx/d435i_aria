@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+
+<name>humanego_d435i</name>
+
+<version>0.0.0</version>
+
+<description>
+HumanEgo D435i recorder
+</description>
+
+<maintainer email="user@email.com">
+user
+</maintainer>
+
+<license>
+Apache-2.0
+</license>
+
+
+<depend>rclpy</depend>
+<depend>launch</depend>
+<depend>launch_ros</depend>
+<depend>realsense2_camera</depend>
+<depend>rosbag2</depend>
+
+<export>
+<build_type>ament_python</build_type>
+</export>
+
+
+</package>

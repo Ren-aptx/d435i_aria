@@ -1,0 +1,6 @@
+source;share/humanego_d435i/hook/pythonpath.ps1
+source;share/humanego_d435i/hook/pythonpath.dsv
+source;share/humanego_d435i/hook/pythonpath.sh
+source;share/humanego_d435i/hook/ament_prefix_path.ps1
+source;share/humanego_d435i/hook/ament_prefix_path.dsv
+source;share/humanego_d435i/hook/ament_prefix_path.sh

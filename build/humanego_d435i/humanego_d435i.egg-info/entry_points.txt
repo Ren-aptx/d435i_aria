@@ -1,0 +1,3 @@
+[console_scripts]
+wait_for_camera = humanego_d435i.wait_for_camera:main
+
