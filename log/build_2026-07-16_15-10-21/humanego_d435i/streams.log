@@ -1,0 +1,32 @@
+[0.248s] Invoking command in '/home/tenda/D435i_Aria/src/humanego_d435i': PYTHONPATH=/home/tenda/D435i_Aria/build/humanego_d435i/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/humanego_d435i build --build-base /home/tenda/D435i_Aria/build/humanego_d435i/build install --record /home/tenda/D435i_Aria/build/humanego_d435i/install.log --install-scripts $base/lib/humanego_d435i --single-version-externally-managed install_data
+[0.342s] running egg_info
+[0.342s] writing ../../build/humanego_d435i/humanego_d435i.egg-info/PKG-INFO
+[0.342s] writing dependency_links to ../../build/humanego_d435i/humanego_d435i.egg-info/dependency_links.txt
+[0.342s] writing entry points to ../../build/humanego_d435i/humanego_d435i.egg-info/entry_points.txt
+[0.342s] writing requirements to ../../build/humanego_d435i/humanego_d435i.egg-info/requires.txt
+[0.342s] writing top-level names to ../../build/humanego_d435i/humanego_d435i.egg-info/top_level.txt
+[0.343s] reading manifest file '../../build/humanego_d435i/humanego_d435i.egg-info/SOURCES.txt'
+[0.343s] writing manifest file '../../build/humanego_d435i/humanego_d435i.egg-info/SOURCES.txt'
+[0.343s] running build
+[0.343s] running build_py
+[0.344s] copying humanego_d435i/export_tf.py -> /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i
+[0.344s] copying humanego_d435i/tf_exporter.py -> /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i
+[0.344s] running install
+[0.344s] running install_lib
+[0.344s] copying /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i/export_tf.py -> /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i
+[0.344s] copying /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i/tf_exporter.py -> /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i
+[0.345s] byte-compiling /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i/export_tf.py to export_tf.cpython-310.pyc
+[0.345s] byte-compiling /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i/tf_exporter.py to tf_exporter.cpython-310.pyc
+[0.345s] running install_data
+[0.345s] running install_egg_info
+[0.346s] removing '/home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i-0.0.0-py3.10.egg-info' (and everything under it)
+[0.346s] Copying ../../build/humanego_d435i/humanego_d435i.egg-info to /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i-0.0.0-py3.10.egg-info
+[0.346s] running install_scripts
+[0.355s] Installing export_camera script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] Installing export_depth script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] Installing export_images script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] Installing export_imu script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] Installing export_tf script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] Installing wait_for_camera script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+[0.355s] writing list of installed files to '/home/tenda/D435i_Aria/build/humanego_d435i/install.log'
+[0.365s] Invoked command in '/home/tenda/D435i_Aria/src/humanego_d435i' returned '0': PYTHONPATH=/home/tenda/D435i_Aria/build/humanego_d435i/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/humanego_d435i build --build-base /home/tenda/D435i_Aria/build/humanego_d435i/build install --record /home/tenda/D435i_Aria/build/humanego_d435i/install.log --install-scripts $base/lib/humanego_d435i --single-version-externally-managed install_data

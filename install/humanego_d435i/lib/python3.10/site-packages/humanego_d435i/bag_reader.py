@@ -7,10 +7,10 @@ from rosidl_runtime_py.utilities import get_message
 class BagReader:
 
 
-    def __init__(self, bag_path):
+    def __init__(self, bag_path, verbose=False):
 
         self.bag_path = bag_path
-
+        self.verbose = verbose
         self.topic_types = self._load_topics()
 
 

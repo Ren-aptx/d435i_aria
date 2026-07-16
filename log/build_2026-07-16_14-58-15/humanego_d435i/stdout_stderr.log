@@ -1,0 +1,28 @@
+running egg_info
+writing ../../build/humanego_d435i/humanego_d435i.egg-info/PKG-INFO
+writing dependency_links to ../../build/humanego_d435i/humanego_d435i.egg-info/dependency_links.txt
+writing entry points to ../../build/humanego_d435i/humanego_d435i.egg-info/entry_points.txt
+writing requirements to ../../build/humanego_d435i/humanego_d435i.egg-info/requires.txt
+writing top-level names to ../../build/humanego_d435i/humanego_d435i.egg-info/top_level.txt
+reading manifest file '../../build/humanego_d435i/humanego_d435i.egg-info/SOURCES.txt'
+writing manifest file '../../build/humanego_d435i/humanego_d435i.egg-info/SOURCES.txt'
+running build
+running build_py
+copying humanego_d435i/camera_exporter.py -> /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i
+copying humanego_d435i/export_camera.py -> /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i
+running install
+running install_lib
+copying /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i/camera_exporter.py -> /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i
+copying /home/tenda/D435i_Aria/build/humanego_d435i/build/lib/humanego_d435i/export_camera.py -> /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i
+byte-compiling /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i/camera_exporter.py to camera_exporter.cpython-310.pyc
+byte-compiling /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i/export_camera.py to export_camera.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/humanego_d435i/humanego_d435i.egg-info to /home/tenda/D435i_Aria/install/humanego_d435i/lib/python3.10/site-packages/humanego_d435i-0.0.0-py3.10.egg-info
+running install_scripts
+Installing export_camera script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+Installing export_depth script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+Installing export_images script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+Installing wait_for_camera script to /home/tenda/D435i_Aria/install/humanego_d435i/lib/humanego_d435i
+writing list of installed files to '/home/tenda/D435i_Aria/build/humanego_d435i/install.log'

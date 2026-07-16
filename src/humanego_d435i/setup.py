@@ -44,6 +44,10 @@ setup(
         'console_scripts': [
             "wait_for_camera = humanego_d435i.wait_for_camera:main",
             'export_images = humanego_d435i.export_images:main',
+            'export_depth = humanego_d435i.export_depth:main',
+            'export_camera = humanego_d435i.export_camera:main',
+            'export_imu = humanego_d435i.export_imu:main',
+            'export_tf = humanego_d435i.export_tf:main',
         ],
     },
 )

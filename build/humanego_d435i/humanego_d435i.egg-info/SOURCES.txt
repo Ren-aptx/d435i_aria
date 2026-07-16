@@ -10,9 +10,17 @@ setup.py
 ../../build/humanego_d435i/humanego_d435i.egg-info/zip-safe
 humanego_d435i/__init__.py
 humanego_d435i/bag_reader.py
+humanego_d435i/camera_exporter.py
+humanego_d435i/depth_exporter.py
+humanego_d435i/export_camera.py
+humanego_d435i/export_depth.py
 humanego_d435i/export_images.py
+humanego_d435i/export_imu.py
+humanego_d435i/export_tf.py
 humanego_d435i/image_exporter.py
+humanego_d435i/imu_exporter.py
 humanego_d435i/test_reader.py
+humanego_d435i/tf_exporter.py
 humanego_d435i/wait_for_camera.py
 launch/camera.launch.py
 launch/record.launch.py
