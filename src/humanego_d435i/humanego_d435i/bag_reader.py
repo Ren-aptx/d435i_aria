@@ -6,12 +6,18 @@ from rosidl_runtime_py.utilities import get_message
 
 class BagReader:
 
+
     def __init__(self, bag_path):
 
         self.bag_path = bag_path
 
+        self.topic_types = self._load_topics()
+
+
+    def _create_reader(self):
+
         storage_options = rosbag2_py.StorageOptions(
-            uri=bag_path,
+            uri=self.bag_path,
             storage_id="sqlite3"
         )
 
@@ -20,40 +26,102 @@ class BagReader:
             output_serialization_format="cdr"
         )
 
-        self.reader = rosbag2_py.SequentialReader()
 
-        self.reader.open(
+        reader = rosbag2_py.SequentialReader()
+
+        reader.open(
             storage_options,
             converter_options
         )
 
-        topic_types = self.reader.get_all_topics_and_types()
+        return reader
 
-        self.type_map = {
-            topic.name: topic.type
-            for topic in topic_types
+
+
+    def _load_topics(self):
+
+        reader = self._create_reader()
+
+        topics = reader.get_all_topics_and_types()
+
+        return {
+            t.name:t.type
+            for t in topics
         }
+
+
 
     def topics(self):
 
-        return list(self.type_map.keys())
+        return list(
+            self.topic_types.keys()
+        )
 
-    def messages(self, topic_name):
 
-        while self.reader.has_next():
 
-            topic, data, timestamp = self.reader.read_next()
+    def has_topic(self, topic):
 
-            if topic != topic_name:
+        return topic in self.topic_types
+
+
+
+    def message_type(self, topic):
+
+        if not self.has_topic(topic):
+
+            raise ValueError(
+                f"Topic not found: {topic}"
+            )
+
+        return self.topic_types[topic]
+
+
+
+    def messages(self, topic):
+
+
+        if not self.has_topic(topic):
+
+            raise ValueError(
+                f"Topic not found: {topic}"
+            )
+
+
+        reader = self._create_reader()
+
+
+        msg_type = get_message(
+            self.topic_types[topic]
+        )
+
+
+        while reader.has_next():
+
+            current_topic, data, timestamp = (
+                reader.read_next()
+            )
+
+
+            if current_topic != topic:
                 continue
 
-            msg_type = get_message(
-                self.type_map[topic]
-            )
 
             msg = deserialize_message(
                 data,
                 msg_type
             )
 
+
             yield msg
+
+
+
+    def count(self, topic):
+
+        total = 0
+
+        for _ in self.messages(topic):
+
+            total += 1
+
+        return total

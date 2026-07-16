@@ -11,6 +11,7 @@ setup.py
 humanego_d435i/__init__.py
 humanego_d435i/bag_reader.py
 humanego_d435i/export_images.py
+humanego_d435i/image_exporter.py
 humanego_d435i/test_reader.py
 humanego_d435i/wait_for_camera.py
 launch/camera.launch.py

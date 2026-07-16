@@ -1,24 +1,47 @@
 from humanego_d435i.bag_reader import BagReader
 
-reader = BagReader(
-    "/home/tenda/HumanEgoData/session_20260716_100157"
+
+bag = "/home/tenda/HumanEgoData/session_20260716_100157"
+
+
+reader = BagReader(bag)
+
+
+print("Topics:")
+for t in reader.topics():
+
+    print(t)
+
+
+
+rgb="/camera/camera/color/image_raw"
+
+imu="/camera/camera/imu"
+
+
+print()
+
+print(
+    "RGB:",
+    reader.count(rgb)
 )
 
-print(reader.topics())
 
-count = 0
+print(
+    "IMU:",
+    reader.count(imu)
+)
 
-for msg in reader.messages(
-    "/camera/camera/color/image_raw"
-):
 
-    count += 1
 
-    if count < 5:
+print("First RGB frame:")
 
-        print(
-            msg.width,
-            msg.height
-        )
 
-print(count)
+for msg in reader.messages(rgb):
+
+    print(
+        msg.width,
+        msg.height
+    )
+
+    break

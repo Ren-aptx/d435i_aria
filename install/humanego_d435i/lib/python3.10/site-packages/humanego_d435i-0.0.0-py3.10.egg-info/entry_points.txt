@@ -1,3 +1,4 @@
 [console_scripts]
+export_images = humanego_d435i.export_images:main
 wait_for_camera = humanego_d435i.wait_for_camera:main
 

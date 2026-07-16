@@ -43,6 +43,7 @@ setup(
     entry_points={
         'console_scripts': [
             "wait_for_camera = humanego_d435i.wait_for_camera:main",
+            'export_images = humanego_d435i.export_images:main',
         ],
     },
 )
